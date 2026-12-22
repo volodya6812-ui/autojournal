@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.pglite-data/
+coverage/
+*.log
+.DS_Store
+*.tsbuildinfo

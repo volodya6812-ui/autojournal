@@ -1,0 +1,14 @@
+{
+  "name": "autojournal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "АвтоЖурнал — учёт обслуживания автомобиля (курсовая работа)",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "start": "node tools/start.mjs",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
